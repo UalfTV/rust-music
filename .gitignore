@@ -1,0 +1,15 @@
+
+# Rust build artifacts
+src-tauri/target/
+
+# Node dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment secrets
+.env
+.env.*
+!.env.example

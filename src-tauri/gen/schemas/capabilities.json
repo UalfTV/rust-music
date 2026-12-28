@@ -1,0 +1,1 @@
+{"verso-wallpaper":{"identifier":"verso-wallpaper","description":"Permite abrir la ventana de fondo de pantalla y sincronizarla","local":true,"windows":["main","wallpaper"],"permissions":["core:default","core:webview:allow-create-webview-window","core:window:allow-close","core:window:allow-destroy","wallpaper:default"]}}

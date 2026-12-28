@@ -1,0 +1,28 @@
+@font-face { font-family: 'Outfit'; font-weight: 100 900; font-display: swap; src: url('./fonts/outfit-latin-wght-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+2000-206F,U+20AC,U+2122; }
+@font-face { font-family: 'Outfit'; font-weight: 100 900; font-display: swap; src: url('./fonts/outfit-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+1E00-1EFF; }
+@font-face { font-family: 'Jakarta'; font-weight: 100 900; font-display: swap; src: url('./fonts/plus-jakarta-sans-latin-wght-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+2000-206F,U+20AC,U+2122; }
+@font-face { font-family: 'Jakarta'; font-weight: 100 900; font-display: swap; src: url('./fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+1E00-1EFF; }
+@font-face { font-family: 'Fraunces'; font-weight: 100 900; font-display: swap; src: url('./fonts/fraunces-latin-wght-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+2000-206F,U+20AC,U+2122; }
+@font-face { font-family: 'Fraunces'; font-weight: 100 900; font-display: swap; src: url('./fonts/fraunces-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+1E00-1EFF; }
+
+:root {
+  --bg-base: #08090c;
+  --surface: #ffffff0a;
+  --surface-hover: #ffffff16;
+  --line: #ffffff12;
+  --text: #f5f6fa;
+  --text-dim: #9a9fb0;
+  --accent: #3ee6a0;
+  --display: 'Outfit', system-ui, sans-serif;
+  --body: 'Jakarta', system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; overflow: hidden; background: var(--bg-base); color: var(--text); font: 14px/1.45 var(--body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--display); letter-spacing: -0.02em; margin: 0; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+button:disabled { cursor: default; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-thumb { background: #ffffff1f; border-radius: 5px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
